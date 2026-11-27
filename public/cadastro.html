@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbearia - Cadastro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="caixa">
+        <h1>Criar conta</h1>
+
+        <form id="form-cadastro">
+            <input type="text" id="nome" placeholder="Nome completo" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="text" id="telefone" placeholder="Telefone" required>
+            <input type="password" id="senha" placeholder="Senha (mínimo 6 caracteres)" required>
+            <button type="submit">Cadastrar</button>
+        </form>
+
+        <p id="mensagem" class="mensagem"></p>
+
+        <p>Já tem conta? <a href="index.html">Entrar</a></p>
+    </div>
+
+    <script src="js/cadastro.js"></script>
+</body>
+</html>

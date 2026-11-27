@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbearia - Meus horários</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Barbearia</h1>
+        <div>
+            <span id="nome-cliente"></span>
+            <button id="btn-sair">Sair</button>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <h2>Novo agendamento</h2>
+
+            <form id="form-agendamento" class="linha">
+                <select id="barbeiro" required></select>
+                <select id="servico" required></select>
+                <input type="date" id="data" required>
+                <select id="horario" required>
+                    <option value="">Horário</option>
+                    <option>09:00</option>
+                    <option>10:00</option>
+                    <option>11:00</option>
+                    <option>13:00</option>
+                    <option>14:00</option>
+                    <option>15:00</option>
+                    <option>16:00</option>
+                    <option>17:00</option>
+                    <option>18:00</option>
+                </select>
+                <button type="submit">Agendar</button>
+            </form>
+
+            <p id="mensagem" class="mensagem"></p>
+        </section>
+
+        <section>
+            <h2>Meus horários</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Data</th>
+                        <th>Horário</th>
+                        <th>Barbeiro</th>
+                        <th>Serviço</th>
+                        <th>Valor</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody id="lista-agendamentos"></tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="js/agenda.js"></script>
+</body>
+</html>
